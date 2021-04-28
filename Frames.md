@@ -68,3 +68,5 @@ return {data:[trace],layout:{title:'My Chart'},frames:frames};
 ```
 
 Result:
+
+![frames](https://user-images.githubusercontent.com/12472719/116399868-ac228100-a829-11eb-8f22-ccbf6b330016.gif)
